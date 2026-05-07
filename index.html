@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій сайт</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffb6d9, #c9b6ff);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 120px;
+        }
+
+        h1 {
+            font-size: 60px;
+        }
+
+        p {
+            font-size: 24px;
+        }
+
+        button {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 15px;
+            background: white;
+            color: #8a2be2;
+            font-size: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            background: #ffe4f2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Привіт!</h1>
+        <p>Це мій перший сайт ✨</p>
+
+        <button onclick="showMessage()">
+            Натисни мене
+        </button>
+    </div>
+
+    <script>
+        function showMessage() {
+            alert("Ти натиснула кнопку 💖");
+        }
+    </script>
+
+</body>
+</html>
